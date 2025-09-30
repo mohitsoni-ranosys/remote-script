@@ -9,7 +9,8 @@
 
   function readDeviceId() {
     try {
-      const v = localStorage.getItem("deviceId");
+      // const v = localStorage.getItem("deviceId");
+      const v = window._bcn.dvc.getTID();
       return v || null;
     } catch (_) { return null; }
   }
